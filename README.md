@@ -41,3 +41,7 @@ from importlib.metadata import version
 print(tinytoken.__file__)
 print(version("tinytoken"))
 ```
+
+## License
+
+TinyToken is distributed under the [MIT License](LICENSE).
